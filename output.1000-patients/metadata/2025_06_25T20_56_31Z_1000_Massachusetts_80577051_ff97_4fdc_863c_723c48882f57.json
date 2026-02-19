@@ -1,0 +1,19 @@
+{
+  "runID": "80577051-ff97-4fdc-863c-723c48882f57",
+  "seed": 1750884991809,
+  "clinicianSeed": 1750884991809,
+  "referenceTime": "20250625",
+  "endTime": "20250625",
+  "version": "master-branch-latest\n",
+  "patientCount": 1003,
+  "providerCount": 1327,
+  "payerCount": 9,
+  "javaVersion": "17.0.14",
+  "generate.thread_pool_size": -1,
+  "generatorThreads": 10,
+  "runStartTime": "2025-06-25T20:56:31Z",
+  "runTimeInSeconds": 10,
+  "exporter.years_of_history": "10",
+  "state": "Massachusetts",
+  "modules": "Chronic_Kidney_Disease"
+}
